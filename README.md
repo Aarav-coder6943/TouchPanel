@@ -3,10 +3,6 @@
 A dedicated touchscreen control panel for Windows, built with Flutter. TouchPanel turns a spare screen (or a small touchscreen) into a macro pad and control surface: media controls, volume, clipboard, notes, app launchers and network tools.
 
 
-## Screenshots
-
-![TouchPanel - touch interface](docs/screenshots/touch.png)
-
 ## Features
 
 - **Media screen** — playback controls and now-playing actions
